@@ -10,8 +10,8 @@ import urllib3
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # إعدادات البوت
-TOKEN = '8101060525:AAG_iy1dO10qJbkr2zOlS0D_eW95pwMepQY'
-ADMIN_ID = '6413007479'
+TOKEN = '9077446515:AAHigMiumMQFwK8_yw8lc7HHF7_8uyWFee8'
+ADMIN_ID = '9136922044'
 GROUP_CHAT_ID = -23  # استبدل هذا بمعرف مجموعتك الفعلي
 
 # إعدادات Djezzy API
